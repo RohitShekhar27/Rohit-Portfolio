@@ -1,0 +1,374 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.transition {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.transition:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Skills card hover effect */
+#skills .col-md-3 {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#skills .col-md-3:hover {
+    transform: translateY(-8px);
+    /* slight lift */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    /* stronger shadow */
+}
+
+
+/* Navbar Styling */
+#navbar {
+    position: sticky;
+    /* keeps navbar fixed at top */
+    top: 0;
+    z-index: 1000;
+    margin-bottom: 0;
+}
+
+.navbar {
+    background-color: #fff;
+    /* clean white background */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    /* subtle shadow */
+}
+
+.navbar-brand {
+    color: #0d6efd;
+    /* Bootstrap primary blue */
+    font-size: 1.3rem;
+    transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+    color: #0a58ca;
+    /* darker blue on hover */
+}
+
+.navbar .nav-link {
+    color: #333;
+    margin-right: 15px;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: #0d6efd;
+}
+
+.navbar .dropdown-menu {
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .dropdown-item {
+    transition: background-color 0.3s ease;
+}
+
+.navbar .dropdown-item:hover {
+    background-color: #f8f9fa;
+}
+
+/* Home Section */
+
+#home {
+    background: linear-gradient(135deg, #ffffff, #0d6efd, #6c63ff);
+    color: #333;
+    /* default text color */
+    padding: 100px 0;
+}
+
+#home h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #0d6efd;
+    /* highlight your name */
+}
+
+#home p.lead {
+    font-size: 1.25rem;
+    color: #555;
+}
+
+#home img {
+    border-radius: 20px;
+    /* curved corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    max-width: 100%;
+    /* responsive */
+    height: auto;
+}
+
+/* 3D Button Styling */
+#home .btn {
+    border-radius: 30px;
+    /* pill shape */
+    padding: 12px 24px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    box-shadow: 0 6px 0 #0a58ca;
+    /* solid shadow for 3D effect */
+    position: relative;
+    top: 0;
+}
+
+#home .btn:active {
+    top: 3px;
+    /* button moves down when clicked */
+    box-shadow: 0 3px 0 #0a58ca;
+}
+#home .btn-outpine-primary {
+    background-color: #0d6efd;
+    border: none;
+    box-shadow: 0 6px 0 #0a58ca;
+    /* darker blue shadow */
+}
+
+/* About Section */
+#about {
+    background: linear-gradient(135deg, #ffffff, #f8f9fa, #e9ecef);
+    /* soft gradient */
+    padding: 80px 0;
+}
+
+#about h2 {
+    color: #0d6efd;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-align: left;
+    /* keeps heading aligned with text */
+}
+
+#about p.lead {
+    color: #444;
+    line-height: 1.7;
+    font-size: 1.1rem;
+}
+
+#about img {
+    border-radius: 50%;
+    /* keep circular shape */
+    border: 3px solid #f8f9fa;
+    /* soft light border */
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    /* subtle shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#about img:hover {
+    transform: scale(1.05);
+    /* gentle zoom */
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+    /* stronger shadow on hover */
+}
+
+/* Skills Section */
+#skills {
+    background: linear-gradient(135deg, #ffffff, #f8f9fa, #e9ecef);
+    /* soft gradient */
+    padding: 80px 0;
+}
+
+#skills h2 {
+    color: #0d6efd;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+#skills .col-md-3 {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#skills .col-md-3:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+#skills .feature-icon {
+    border-radius: 16px;
+    padding: 25px;
+    font-size: 2rem;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#skills .feature-icon:hover {
+    transform: scale(1.1);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+#skills h5 {
+    margin-top: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+#skills p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+
+/* projects */
+#projects {
+    background: linear-gradient(135deg, #ffffff, #f8f9fa, #e9ecef);
+    padding: 80px 0;
+}
+
+#projects h2 {
+    color: #0d6efd;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+#projects .card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#projects .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+#projects .card img {
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 3px solid #1c2430;
+    /* accent line */
+}
+
+#projects .card-title {
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+#projects .card-text {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+#projects .btn {
+    border-radius: 25px;
+    /* curved buttons */
+    padding: 8px 16px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    position: relative;
+    top: 0;
+}
+
+#projects .btn {
+    border-radius: 25px;
+    /* curved pill shape */
+    padding: 10px 18px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+}
+
+/* Dark button (View Code) */
+
+#projects .btn-dark:hover {
+    background-color: #000;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Outline Primary button (Live Demo) */
+#projects .btn-outline-primary {
+    background-color: #fff;
+    color: #0d6efd;
+    border: 2px solid #0d6efd;
+    box-shadow: 0 4px 8px rgba(13, 110, 253, 0.25);
+    /* subtle blue shadow */
+}
+
+#projects .btn-outline-primary:hover {
+    background-color: #0d6efd;
+    color: #fff;
+    box-shadow: 0 6px 12px rgba(13, 110, 253, 0.35);
+}
+
+/* Active state (click effect) */
+#projects .btn:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Contact Section */
+#contact {
+    background: linear-gradient(135deg, #ffffff, #f8f9fa, #e9ecef);
+    /* soft gradient */
+    padding: 80px 0;
+}
+
+#contact h2 {
+    color: #0d6efd;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+/* Form styling */
+#contact form .form-control {
+    border-radius: 8px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#contact form .form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 6px rgba(13, 110, 253, 0.4);
+}
+
+/* Submit button */
+#contact .btn-primary {
+    border-radius: 25px;
+    padding: 10px 20px;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(13, 110, 253, 0.25);
+    transition: all 0.3s ease;
+}
+
+#contact .btn-primary:hover {
+    background-color: #0a58ca;
+    box-shadow: 0 6px 12px rgba(13, 110, 253, 0.35);
+}
+
+/* Social links */
+#contact ul li {
+    margin-bottom: 12px;
+}
+
+#contact ul li a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #333;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+#contact ul li a:hover {
+    color: #0d6efd;
+}
+
+
